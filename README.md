@@ -13,7 +13,7 @@ All sensors and subsystems are packaged in the hull: camera dome at the nose, ve
 
 ## Docking station
 
-<img src="auv-docking-station-cad.jpg" alt="SolidWorks assembly of the AUV inside the docking station" width="100%">
+<img src="docking.png" alt="SolidWorks assembly of the AUV docking sequence" width="100%">
 
 A guide cone funnels the AUV into a cage tunnel, and a locking linkage latches the vehicle once it is inside. Designed in SolidWorks.
 
